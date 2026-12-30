@@ -9,7 +9,7 @@ redirect_from:
 
 I am a postgraduate student in Atmospheric and Climate Science.
 
-I obtained a Bachelor's degree in Atmospheric Science from [Nanjing University of Information Science and Technology](https://www.nuist.edu.cn/), followed by a Master's degree in Physical Oceanography under the supervision of Professor [Qiaoyan Wu](https://scholar.google.com/citations?user=xtOljf4AAAAJ&hl=en). I am currently visiting Dr. [Chundi Hu](https://person.zju.edu.cn/hucd)'s research group at Zhejiang University as part of an academic exchange. I am actively seeking PhD and research assistant (RA) positions.
+I obtained a Bachelor's degree in Atmospheric Science from [Nanjing University of Information Science and Technology](https://www.nuist.edu.cn/), followed by a Master's degree in Physical Oceanography under the supervision of Professor [Qiaoyan Wu](https://scholar.google.com/citations?user=xtOljf4AAAAJ&hl=en). I am currently visiting Dr. [Chundi Hu](https://person.zju.edu.cn/hucd)'s research group at Zhejiang University. I am actively seeking PhD and research assistant (RA) positions.
 
 My research focuses on tropical cyclone (TC) dynamics, with particular interests in intensification, eyewall replacement cycles (ERC), and climatology of TCs. 
 
