@@ -11,6 +11,7 @@ redirect_from:
 
 Education
 ======
+* Academic Exchange, Zhejiang University, 2026
 * M.S. in Physical Oceanography, Second Institute of Oceanography, MNR, 2025
 * B.S. in Atmospheric Sciences, Nanjing University of Information Science & Technology, 2022
   
